@@ -1,10 +1,5 @@
 {
-  "config_version": 333,
-  "advertiser_info": {
-    "contact_url": "https://github.com/verokod",
-    "message": "Want to feature your software, app, or website here?\n\nReach thousands of privacy-conscious desktop users directly inside All Browser Cleaner!\n\nWebsite: https://verokod.github.io/all-browser-cleaner/",
-    "title": "Ads by All Browser Cleaner"
-  },
+  "config_version": 334,
   "footer_text": "Sponsored • Learn more ℹ",
   "remote_config_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/sponsors.json",
   "spot_1_header": {
