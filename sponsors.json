@@ -1,5 +1,5 @@
 {
-  "config_version": 335,
+  "config_version": 336,
   "footer_text": "Sponsored • Learn more ℹ",
   "remote_config_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/sponsors.json",
   "spot_1_header": {
@@ -96,7 +96,7 @@
     "url": ""
   },
   "footer_wish": {
-    "enabled": true,
+    "enabled": false,
     "text": "💡 Tip: Clean weekly for best performance",
     "link": "",
     "color": "#c68b2c"
