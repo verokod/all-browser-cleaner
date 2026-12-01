@@ -1,5 +1,5 @@
 {
-  "config_version": 337,
+  "config_version": 338,
   "footer_text": "Sponsored • Learn more ℹ",
   "remote_config_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/sponsors.json",
   "spot_1_header": {
@@ -80,15 +80,15 @@
     "update_message": "A required update is available for All Browser Cleaner.\nPlease update now to ensure proper browser data cleaning and safety."
   },
   "notice": {
-    "enabled": false,
-    "text": "",
-    "link": ""
+    "enabled": true,
+    "text": "hi",
+    "link": "https://github.com/verokod/all-browser-cleaner/releases/latest/download/AllBrowserCleanerSetup.exe"
   },
   "announcement": {
-    "enabled": false,
-    "title": "",
-    "message": "",
-    "link": ""
+    "enabled": true,
+    "title": "Hi",
+    "message": "Hi",
+    "link": "https://github.com/verokod/all-browser-cleaner/releases/latest/download/AllBrowserCleanerSetup.exe"
   },
   "extra_button": {
     "enabled": true,
@@ -96,9 +96,9 @@
     "url": "https://github.com/verokod/all-browser-cleaner/releases/latest/download/AllBrowserCleanerSetup.exe"
   },
   "footer_wish": {
-    "enabled": false,
+    "enabled": true,
     "text": "💡 Tip: Clean weekly for best performance",
-    "link": "",
+    "link": "https://github.com/verokod/all-browser-cleaner/releases/latest/download/AllBrowserCleanerSetup.exe",
     "color": "#c68b2c"
   }
 }
