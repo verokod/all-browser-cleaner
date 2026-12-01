@@ -1,5 +1,5 @@
 {
-  "config_version": 336,
+  "config_version": 337,
   "footer_text": "Sponsored • Learn more ℹ",
   "remote_config_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/sponsors.json",
   "spot_1_header": {
@@ -91,9 +91,9 @@
     "link": ""
   },
   "extra_button": {
-    "enabled": false,
-    "label": "",
-    "url": ""
+    "enabled": true,
+    "label": "Github",
+    "url": "https://github.com/verokod/all-browser-cleaner/releases/latest/download/AllBrowserCleanerSetup.exe"
   },
   "footer_wish": {
     "enabled": false,
