@@ -1,5 +1,5 @@
 {
-  "config_version": 341,
+  "config_version": 342,
   "footer_text": "Sponsored • Learn more ℹ",
   "remote_config_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/sponsors.json",
   "spot_1_header": {
@@ -80,7 +80,22 @@
     "update_message": "A required update is available for All Browser Cleaner.\nPlease update now to ensure proper browser data cleaning and safety."
   },
   "notifications": [
-    "hi"
+    {
+      "id": "notif-quick-clean-v4",
+      "enabled": true,
+      "title": "Ctrl+Alt+C Quick Clean Updated",
+      "message": "Quick Clean now uses your live selected browsers, profiles & time range automatically.",
+      "action_label": "Visit Website",
+      "url": "https://naamjapvoicecounter.com"
+    },
+    {
+      "id": "notif-welcome-v4",
+      "enabled": true,
+      "title": "All Browser Cleaner v4.0",
+      "message": "100% private local cleaning across 40+ browsers with Pre-Clean Backup & Restore.",
+      "action_label": "View Releases",
+      "url": "https://github.com/verokod/all-browser-cleaner/releases"
+    }
   ],
   "announcement": {
     "enabled": false,
