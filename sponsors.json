@@ -1,5 +1,5 @@
 {
-  "config_version": 342,
+  "config_version": 343,
   "footer_text": "Sponsored • Learn more ℹ",
   "remote_config_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/sponsors.json",
   "spot_1_header": {
@@ -81,7 +81,7 @@
   },
   "notifications": [
     {
-      "id": "notif-quick-clean-v4",
+      "id": "notif-quick-clean-v41",
       "enabled": true,
       "title": "Ctrl+Alt+C Quick Clean Updated",
       "message": "Quick Clean now uses your live selected browsers, profiles & time range automatically.",
@@ -89,7 +89,7 @@
       "url": "https://naamjapvoicecounter.com"
     },
     {
-      "id": "notif-welcome-v4",
+      "id": "notif-welcome-v41",
       "enabled": true,
       "title": "All Browser Cleaner v4.0",
       "message": "100% private local cleaning across 40+ browsers with Pre-Clean Backup & Restore.",
