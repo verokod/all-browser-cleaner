@@ -1,5 +1,5 @@
 {
-  "config_version": 344,
+  "config_version": 345,
   "footer_text": "Sponsored • Learn more ℹ",
   "remote_config_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/sponsors.json",
   "spot_1_header": {
@@ -81,20 +81,20 @@
   },
   "notifications": [
     {
-      "id": "notif-quick-clean-v41",
-      "enabled": false,
-      "title": "Ctrl+Alt+C Quick Clean Updated",
-      "message": "Quick Clean now uses your live selected browsers, profiles & time range automatically.",
+      "id": "notif-v40-launch",
+      "enabled": true,
+      "title": "Welcome to All Browser Cleaner v4.0",
+      "message": "Rebuilt 3x lighter (under 10 MB) with Pre-Clean Backup & Restore, Keep-List, and instant Ctrl+Alt+C Quick Clean.",
       "action_label": "Visit Website",
-      "url": "https://naamjapvoicecounter.com"
+      "url": "https://verokod.github.io/all-browser-cleaner/"
     },
     {
-      "id": "notif-welcome-v41",
-      "enabled": false,
-      "title": "All Browser Cleaner v4.0",
-      "message": "100% private local cleaning across 40+ browsers with Pre-Clean Backup & Restore.",
-      "action_label": "View Releases",
-      "url": "https://github.com/verokod/all-browser-cleaner/releases"
+      "id": "notif-v40-rate",
+      "enabled": true,
+      "title": "Enjoying All Browser Cleaner?",
+      "message": "Free, private by design, and built with zero tracking. A quick rating on Microsoft Store helps more users discover the app!",
+      "action_label": "Rate on Store",
+      "url": "https://apps.microsoft.com/detail/9PJS3WD4TS8R"
     }
   ],
   "announcement": {
