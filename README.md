@@ -11,15 +11,13 @@ By **[Verokod](https://github.com/verokod)**
 ## Download
 
 - <img src="logo-microsoft.svg" width="15" alt=""> **[Get it from Microsoft Store](https://apps.microsoft.com/detail/9PJS3WD4TS8R)** — signed by Microsoft; installs and updates through the Store.
-- <img src="icon-download.svg" width="15" alt=""> **[Download AllBrowserCleanerSetup.exe (v3.0)](https://github.com/verokod/all-browser-cleaner/releases/latest/download/AllBrowserCleanerSetup.exe)** — official Windows installer.
+- <img src="icon-download.svg" width="15" alt=""> **[Download AllBrowserCleanerSetup.exe (v4.0.0)](https://github.com/verokod/all-browser-cleaner/releases/latest/download/AllBrowserCleanerSetup.exe)** — official Windows installer (Tauri / Rust + WebView2).
 
 Free • Windows 10 & 11 • No sign-up
 
-### Checksum (SHA-256):
-- `AllBrowserCleanerSetup.exe` (35.7 MB): `060568DB2394D429D960171385645DBE680DDD6B26824D38AF157E7A4E88B683`
+## What's New in v4.0.0
 
-## What's New in v3.0
-
+- **Tauri / Rust + WebView2 Architecture**: Faster native Rust backend with a lightweight WebView2 interface.
 - **Smart Junk Preview**: Scan in real time and see exactly how much junk and cache each browser holds before you clean.
 - **Safety Backups**: Keep your browser profiles safely backed up in Documents with easy one-click restoration.
 - **Full Profile Reset**: Advanced deep profile wipe with safety confirmations when you need a completely clean slate.
