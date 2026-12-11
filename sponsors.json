@@ -1,5 +1,5 @@
 {
-  "config_version": 343,
+  "config_version": 344,
   "footer_text": "Sponsored • Learn more ℹ",
   "remote_config_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/sponsors.json",
   "spot_1_header": {
@@ -82,7 +82,7 @@
   "notifications": [
     {
       "id": "notif-quick-clean-v41",
-      "enabled": true,
+      "enabled": false,
       "title": "Ctrl+Alt+C Quick Clean Updated",
       "message": "Quick Clean now uses your live selected browsers, profiles & time range automatically.",
       "action_label": "Visit Website",
@@ -90,7 +90,7 @@
     },
     {
       "id": "notif-welcome-v41",
-      "enabled": true,
+      "enabled": false,
       "title": "All Browser Cleaner v4.0",
       "message": "100% private local cleaning across 40+ browsers with Pre-Clean Backup & Restore.",
       "action_label": "View Releases",
