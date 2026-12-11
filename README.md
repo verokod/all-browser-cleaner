@@ -15,13 +15,14 @@ By **[Verokod](https://github.com/verokod)**
 
 Free • Windows 10 & 11 • No sign-up
 
-## What's New in v4.0.0
+## What's New in Version 4.0.0
 
-- **Tauri / Rust + WebView2 Architecture**: Faster native Rust backend with a lightweight WebView2 interface.
-- **Smart Junk Preview**: Scan in real time and see exactly how much junk and cache each browser holds before you clean.
-- **Safety Backups**: Keep your browser profiles safely backed up in Documents with easy one-click restoration.
-- **Full Profile Reset**: Advanced deep profile wipe with safety confirmations when you need a completely clean slate.
-- **Modern Experience**: Readable 3-column cleaning history, faster native Windows DNS flushing, and refreshed UI.
+- **3x Smaller & Faster (Under 10 MB!)** — Rebuilt from ~33 MB down to under 10 MB for instant launch and ultra-light memory usage.
+- **Brand-New Modern Interface** — Clean, responsive design built natively for Windows 10 & 11.
+- **Instant Ctrl+Alt+C Quick Clean** — Clean your selected browsers anytime in the background with one shortcut.
+- **Pre-Clean Backup & Restore** — Safely back up browser profiles before cleaning and restore them anytime.
+- **One-Click DNS Cache Flush** — Clear Windows DNS resolver cache along with browser junk for fresher connections.
+- **Smarter Protection & Notifications** — Stay signed in on favorite sites with Keep-List, shield primary browsers, and get clean in-app updates via the new Notification Bell.
 
 > **Install note (direct .exe only):** the .exe installer is new software, so Windows SmartScreen may show "Windows protected your PC" on first run. Click **More info** → **Run anyway** to continue. The Microsoft Store version does not show this warning.
 
