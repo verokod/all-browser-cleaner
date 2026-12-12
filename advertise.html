@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advertise — All Browser Cleaner by Verokod</title>
+<meta name="description" content="Sponsor or advertise inside All Browser Cleaner — clean in-app placements for Windows desktop users, with zero tracking.">
+<link rel="icon" href="/all-browser-cleaner/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/all-browser-cleaner/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/all-browser-cleaner/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/all-browser-cleaner/apple-touch-icon.png">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:"Segoe UI", Arial, sans-serif; color:#1e293b; background:#f8fafc; line-height:1.6; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  header { background:#0f2a43; color:#fff; padding:14px 0; }
+  header .wrap { display:flex; justify-content:space-between; align-items:center; }
+  .brand { font-size:20px; font-weight:700; letter-spacing:1px; }
+  .brand span { color:#7dd3fc; }
+  .brand a { color:#fff; text-decoration:none; }
+  nav a { color:#cbd5e1; text-decoration:none; margin-left:22px; font-size:14px; }
+  nav a:hover { color:#fff; }
+
+  .hero { background:linear-gradient(135deg,#0f2a43 0%,#164e7e 65%,#0c4a6e 100%); color:#fff; padding:48px 0 42px; text-align:center; }
+  .badge-top { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.6px; text-transform:uppercase; color:#7dd3fc; background:rgba(125,211,252,.14); border:1px solid rgba(125,211,252,.35); padding:3px 12px; border-radius:999px; margin-bottom:12px; }
+  .hero h1 { font-size:36px; margin-bottom:10px; }
+  .hero p { color:#e2e8f0; max-width:650px; margin:0 auto 22px; font-size:16px; }
+  .btn { display:inline-flex; align-items:center; gap:8px; padding:12px 26px; border-radius:8px; font-size:15px; font-weight:600; text-decoration:none; margin:4px; cursor:pointer; border:none; }
+  .btn-main { background:#22c55e; color:#fff; }
+  .btn-main:hover { background:#16a34a; }
+  .btn-alt { background:transparent; color:#fff; border:1px solid #7dd3fc; }
+  .btn-alt:hover { background:rgba(125,211,252,.15); }
+  .hero-pills { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:20px; }
+  .hero-pills span { background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.16); color:#bae6fd; font-size:13px; font-weight:600; padding:5px 12px; border-radius:999px; }
+
+  section { padding:46px 0 8px; }
+  h2 { font-size:25px; color:#0f2a43; margin-bottom:6px; }
+  .sub { color:#64748b; margin-bottom:20px; font-size:15px; }
+
+  /* Interactive Screenshot Spotlight */
+  .tabs { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+  .tab { border:1px solid #cbd5e1; background:#fff; color:#0f2a43; padding:8px 14px; border-radius:8px; font-size:13.5px; font-weight:600; cursor:pointer; transition:all .15s; }
+  .tab:hover { border-color:#164e7e; background:#f1f5f9; }
+  .tab.active { background:#0f2a43; color:#fff; border-color:#0f2a43; }
+
+  .shot-box { background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:10px; box-shadow:0 10px 28px rgba(15,42,67,.10); position:relative; }
+  .shot-wrap { position:relative; border-radius:8px; overflow:hidden; }
+  .shot-wrap img { display:block; width:100%; height:auto; }
+  .spot-ov { position:absolute; border:2.5px solid #38bdf8; border-radius:8px; background:rgba(56,189,248,.12); box-shadow:0 0 0 3px rgba(14,165,233,.28); opacity:0; transition:opacity .2s; pointer-events:none; }
+  .spot-ov.show { opacity:1; }
+  .ov-h { top:1.62%; left:48.91%; width:31.19%; height:6.96%; border-radius:8px; }
+  .ov-l { top:49.22%; left:0.63%; width:13.15%; height:50.39%; border-radius:10px; }
+  .ov-r { top:49.31%; left:82.26%; width:16.90%; height:50.29%; border-radius:10px; }
+  .shot-cap { font-size:13.5px; color:#475569; padding:10px 6px 2px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+  .card { background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:18px; transition:transform .15s, box-shadow .15s; }
+  .card:hover { transform:translateY(-2px); box-shadow:0 8px 20px rgba(15,42,67,.06); }
+  .card h3 { font-size:16px; color:#0f2a43; margin-bottom:6px; }
+  .card .size { display:inline-block; font-size:12px; font-weight:700; color:#0369a1; background:#e0f2fe; padding:2px 9px; border-radius:999px; margin-bottom:8px; }
+  .card p { font-size:14px; color:#475569; margin:0; }
+  code { background:#f1f5f9; color:#0f2a43; padding:1px 5px; border-radius:4px; font-size:12.5px; word-break:break-all; overflow-wrap:anywhere; }
+
+  /* Interactive Inquiry Card */
+  .book-card { background:#0f2a43; color:#e2e8f0; border-radius:12px; padding:28px; display:grid; grid-template-columns:1.1fr 1fr; gap:24px; align-items:center; }
+  .book-card h2 { color:#fff; margin-bottom:8px; }
+  .book-card p { color:#cbd5e1; margin-bottom:14px; font-size:14.5px; }
+  .checks { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+  .chk { display:inline-flex; align-items:center; gap:6px; background:rgba(255,255,255,.09); border:1px solid rgba(255,255,255,.2); padding:6px 11px; border-radius:8px; font-size:13px; cursor:pointer; color:#fff; }
+  .chk input { accent-color:#22c55e; }
+  .field { width:100%; padding:10px 12px; border-radius:8px; border:1px solid rgba(255,255,255,.22); background:rgba(15,23,42,.55); color:#fff; font-size:14px; margin-bottom:12px; outline:none; }
+  .field::placeholder { color:#94a3b8; }
+  .btn-copy { background:rgba(255,255,255,.1); color:#bae6fd; border:1px solid rgba(125,211,252,.35); padding:10px 14px; border-radius:8px; font-size:13.5px; font-weight:600; cursor:pointer; }
+  .btn-copy:hover { background:rgba(255,255,255,.18); }
+
+  footer { margin-top:56px; background:#0b1e30; color:#94a3b8; padding:26px 0; font-size:13px; text-align:center; }
+  footer a { color:#7dd3fc; text-decoration:none; }
+  @media (max-width:740px) { .book-card { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand"><a href="/all-browser-cleaner/">VERO<span>KOD</span></a></div>
+    <nav>
+      <a href="/all-browser-cleaner/#features">Features</a>
+      <a href="/all-browser-cleaner/#browsers">Browsers</a>
+      <a href="/all-browser-cleaner/#download">Download</a>
+      <a href="/all-browser-cleaner/about">About</a>
+      <a href="/all-browser-cleaner/faq">FAQ</a>
+      <a href="/all-browser-cleaner/privacy">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="badge-top">Sponsor &amp; Advertiser Portal</span>
+    <h1>Advertise in All Browser Cleaner</h1>
+    <p>Feature your software, web app, or website directly inside a fast Windows desktop utility — cleanly, honestly, and with zero tracking.</p>
+    <a class="btn btn-main" href="#book">Book an Ad Spot</a>
+    <a class="btn btn-alt" href="#placements">View Placements</a>
+    <div class="hero-pills">
+      <span>Windows 10 &amp; 11 Desktop</span>
+      <span>Zero Ad-Blockers</span>
+      <span>Direct Click-Through</span>
+      <span>Live Remote Updates</span>
+    </div>
+  </div>
+</div>
+
+<section id="placements">
+  <div class="wrap">
+    <h2>Interactive Placement Preview</h2>
+    <p class="sub">Click any placement button to highlight exactly where your banner appears inside the app.</p>
+
+    <div class="tabs">
+      <button class="tab active" data-spot="all" type="button">Show All 3 Spots</button>
+      <button class="tab" data-spot="h" type="button">1. Top Header (1080 × 116)</button>
+      <button class="tab" data-spot="l" type="button">2. Left Sidebar (200 × 410)</button>
+      <button class="tab" data-spot="r" type="button">3. Right Cockpit (258 × 410)</button>
+    </div>
+
+    <div class="shot-box">
+      <div class="shot-wrap">
+        <img src="app-screenshot.png" alt="All Browser Cleaner live placement preview">
+        <div class="spot-ov ov-h show" id="ov-h"></div>
+        <div class="spot-ov ov-l show" id="ov-l"></div>
+        <div class="spot-ov ov-r show" id="ov-r"></div>
+      </div>
+      <div class="shot-cap">
+        <span id="cap-text">Highlighting: All 3 native in-app banner placements</span>
+        <span>Format: PNG / JPG • Max 500 KB</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Placement Details</h2>
+    <p class="sub">Clean static creatives with direct links to your product or website.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>1. Top Header Banner</h3>
+        <span class="size">1080 × 116 px</span>
+        <p>Wide horizontal strip at the top of the Cleaner Dashboard — visible immediately on launch.</p>
+      </div>
+      <div class="card">
+        <h3>2. Left Sidebar Card</h3>
+        <span class="size">200 × 410 px</span>
+        <p>Vertical spotlight card positioned directly beneath the main navigation menu.</p>
+      </div>
+      <div class="card">
+        <h3>3. Right Cockpit Card</h3>
+        <span class="size">258 × 410 px</span>
+        <p>High-visibility feature card placed right below the main Clean action panel.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Analytics &amp; Click Tracking (UTM Ready)</h2>
+    <p class="sub">All Browser Cleaner collects zero telemetry — you still measure every click and conversion cleanly on your own site.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Custom UTM Destination URLs</h3>
+        <p>Include UTM parameters in your banner link (e.g. <code>?utm_source=allbrowsercleaner&amp;utm_medium=banner&amp;utm_campaign=spot1</code>) to track visits, countries, and conversions in Google Analytics, Plausible, or your server logs.</p>
+      </div>
+      <div class="card">
+        <h3>Custom Redirect / Shortlinks</h3>
+        <p>Prefer your own click-counting redirect link? You can provide a branded shortlink (e.g. <code>go.yourdomain.com/offer</code>) as your banner destination URL.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="wrap">
+    <div class="book-card">
+      <div>
+        <h2>Book a Sponsorship Spot</h2>
+        <p>Select the slot(s) you want, enter your website URL, and send a direct inquiry — no middlemen, no ad networks.</p>
+        <button class="btn-copy" id="copy-email" type="button">Copy: verokod.support@gmail.com</button>
+      </div>
+      <div>
+        <div class="checks">
+          <label class="chk"><input type="checkbox" value="Top Header (1080x116)" checked> Top Header</label>
+          <label class="chk"><input type="checkbox" value="Left Sidebar (200x410)"> Left Sidebar</label>
+          <label class="chk"><input type="checkbox" value="Right Cockpit (258x410)"> Right Cockpit</label>
+        </div>
+        <input class="field" id="brand-url" type="url" placeholder="Your website or product URL (e.g. https://example.com)" />
+        <button class="btn btn-main" id="send-inquiry" type="button" style="margin:0;">Send Sponsorship Inquiry →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    © 2026 Verokod — All Browser Cleaner &nbsp;•&nbsp; <a href="/all-browser-cleaner/about">About</a> &nbsp;•&nbsp; <a href="/all-browser-cleaner/faq">FAQ</a> &nbsp;•&nbsp; <a href="/all-browser-cleaner/privacy">Privacy Policy</a> &nbsp;•&nbsp; <a href="/all-browser-cleaner/terms">Terms of Use</a> &nbsp;•&nbsp; <a href="/all-browser-cleaner/advertise">Advertise</a> &nbsp;•&nbsp; <a href="https://github.com/verokod/all-browser-cleaner">GitHub</a> &nbsp;•&nbsp; <a href="https://ko-fi.com/verokod">Support on Ko-fi</a><br>
+    Advertising &amp; sponsorship: <a href="mailto:verokod.support@gmail.com">verokod.support@gmail.com</a>
+  </div>
+</footer>
+
+<script>
+  const caps = {
+    all: 'Highlighting: All 3 native in-app banner placements',
+    h: '1. Top Header Banner (1080 × 116 px) — Top of Cleaner Dashboard',
+    l: '2. Left Sidebar Card (200 × 410 px) — Below Navigation Menu',
+    r: '3. Right Cockpit Card (258 × 410 px) — Below Clean Button'
+  };
+  const ovs = { h: document.getElementById('ov-h'), l: document.getElementById('ov-l'), r: document.getElementById('ov-r') };
+  const cap = document.getElementById('cap-text');
+  document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+    t.classList.add('active');
+    const s = t.dataset.spot;
+    cap.textContent = caps[s];
+    Object.entries(ovs).forEach(([k, el]) => el.classList.toggle('show', s === 'all' || s === k));
+  }));
+
+  document.getElementById('copy-email').addEventListener('click', function () {
+    navigator.clipboard?.writeText('verokod.support@gmail.com');
+    const o = this.textContent;
+    this.textContent = 'Copied: verokod.support@gmail.com ✓';
+    setTimeout(() => this.textContent = o, 2000);
+  });
+
+  document.getElementById('send-inquiry').addEventListener('click', () => {
+    const picked = [...document.querySelectorAll('.chk input:checked')].map(c => c.value).join(', ') || 'All Placements';
+    const url = document.getElementById('brand-url').value.trim() || '(not provided yet)';
+    const subject = encodeURIComponent('Advertising Inquiry — All Browser Cleaner');
+    const body = encodeURIComponent(`Hi Verokod Team,\n\nI would like to advertise in All Browser Cleaner.\n\nPreferred Placement(s): ${picked}\nProduct / Website URL: ${url}\n\nPlease share availability and pricing details.\n`);
+    window.location.href = `mailto:verokod.support@gmail.com?subject=${subject}&body=${body}`;
+  });
+</script>
+</body>
+</html>
