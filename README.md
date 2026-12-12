@@ -55,5 +55,5 @@ All cleaning happens on your own PC. All Browser Cleaner collects no data, has n
 
 ## Contact
 
-- Advertising & sponsorship: https://github.com/verokod
+- Advertise With Us: https://verokod.github.io/all-browser-cleaner/advertise (or verokod.support@gmail.com)
 - More from Verokod: https://github.com/verokod
