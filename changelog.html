@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Changelog — All Browser Cleaner (v1.0 → v4.1)</title>
-<meta name="description" content="Complete release history and changelog for All Browser Cleaner from v1.0 to v4.1 — native Rust rewrite under 10 MB, Quick Clean, Keep-List, and Backup &amp; Restore.">
+<meta name="description" content="Complete release history and changelog for All Browser Cleaner from v1.0.0 to v4.1.0 — under 10 MB rewrite, Quick Clean, Keep-List, and Backup &amp; Restore.">
 <link rel="icon" href="/all-browser-cleaner/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/all-browser-cleaner/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/all-browser-cleaner/favicon-16x16.png">
@@ -26,17 +26,17 @@
 
   main { padding:38px 0 8px; }
   .timeline { position:relative; max-width:820px; padding-left:28px; border-left:2px solid #cbd5e1; margin-left:8px; }
-  .rel { position:relative; background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:20px 22px; margin-bottom:20px; }
-  .rel::before { content:""; position:absolute; left:-36px; top:24px; width:14px; height:14px; border-radius:50%; background:#94a3b8; border:3px solid #f8fafc; }
+  .rel { position:relative; background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:18px 22px; margin-bottom:18px; }
+  .rel::before { content:""; position:absolute; left:-36px; top:22px; width:14px; height:14px; border-radius:50%; background:#94a3b8; border:3px solid #f8fafc; }
   .rel.latest { border-color:#7dd3fc; box-shadow:0 6px 20px rgba(15,42,67,.06); }
   .rel.latest::before { background:#22c55e; box-shadow:0 0 0 3px rgba(34,197,94,.22); }
   .rel-head { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:10px; }
-  .ver { font-size:19px; font-weight:700; color:#0f2a43; margin-right:4px; }
+  .ver { font-size:18.5px; font-weight:700; color:#0f2a43; margin-right:4px; }
   .date { font-size:12.5px; color:#64748b; font-weight:600; margin-left:auto; }
   .tag { font-size:12px; font-weight:700; padding:2px 10px; border-radius:999px; background:#e0f2fe; color:#0369a1; }
   .tag.new { background:#dcfce7; color:#166534; }
   .rel ul { margin:0 0 0 20px; color:#475569; font-size:14.5px; }
-  .rel li { margin-bottom:6px; }
+  .rel li { margin-bottom:5px; }
 
   .cta-box { margin-top:28px; max-width:820px; background:#0f2a43; color:#e2e8f0; border-radius:12px; padding:24px 26px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; }
   .cta-box h2 { color:#fff; font-size:21px; margin-bottom:4px; }
@@ -73,7 +73,7 @@
 <div class="pagehead">
   <div class="wrap">
     <h1>Changelog &amp; Release History</h1>
-    <p>Every major milestone from v1.0 to v4.1 — built openly for speed, safety, and privacy on Windows.</p>
+    <p>Every public release from v1.0.0 to v4.1.0 — built continuously for speed, safety, and privacy on Windows.</p>
   </div>
 </div>
 
@@ -84,7 +84,6 @@
         <div class="rel-head">
           <span class="ver">Version 4.1.0</span>
           <span class="tag new">Latest Release</span>
-          <span class="tag">Microsoft Store &amp; Setup (.exe)</span>
           <span class="date">Dec 2026</span>
         </div>
         <ul>
@@ -97,12 +96,12 @@
       <div class="rel">
         <div class="rel-head">
           <span class="ver">Version 4.0.0</span>
-          <span class="tag">Major Native Rewrite</span>
+          <span class="tag">Major Rewrite</span>
           <span class="date">Dec 2026</span>
         </div>
         <ul>
           <li><b>3x Smaller &amp; Faster (Under 10 MB):</b> Rebuilt from ~33 MB down to under 10 MB for instant launch and minimal memory usage.</li>
-          <li><b>Brand-New Modern Interface:</b> Clean responsive dashboard with left navigation, right Quick-Clean cockpit, and updated About &amp; Ko-fi support cards.</li>
+          <li><b>Brand-New Modern Interface:</b> Clean 3-column dashboard with left navigation, right Quick-Clean cockpit, and updated About &amp; Ko-fi support cards.</li>
           <li><b>Instant Ctrl+Alt+C Quick Clean:</b> Trigger background cleaning across your live selected browsers, profiles, and time range with one global hotkey.</li>
           <li><b>Pre-Clean Backup &amp; Restore:</b> Safely back up browser profiles to <i>Documents</i> before cleaning and restore them anytime.</li>
           <li><b>Keep-List Cookie Protection:</b> Stay signed in on trusted websites while wiping tracking cookies everywhere else.</li>
@@ -126,14 +125,56 @@
 
       <div class="rel">
         <div class="rel-head">
+          <span class="ver">Version 2.1.0</span>
+          <span class="date">Oct 2026</span>
+        </div>
+        <ul>
+          <li><b>About &amp; Support Polish:</b> Added clean Ko-fi creator support options and refreshed release notes.</li>
+        </ul>
+      </div>
+
+      <div class="rel">
+        <div class="rel-head">
           <span class="ver">Version 2.0.0</span>
           <span class="tag">Expanded Browsers</span>
-          <span class="date">Nov 2026</span>
+          <span class="date">Oct 2026</span>
         </div>
         <ul>
           <li><b>More Browsers Supported:</b> Added DuckDuckGo Browser, Vivaldi, Opera, and custom manual browser paths.</li>
           <li><b>3-Column Cleaning History &amp; Export:</b> Persistent cleanup log tracking date, browsers cleaned, and freed disk space.</li>
-          <li><b>Inno Setup Windows Installer:</b> Classic installer with Start Menu &amp; Desktop shortcuts alongside portable builds.</li>
+        </ul>
+      </div>
+
+      <div class="rel">
+        <div class="rel-head">
+          <span class="ver">Version 1.3.0</span>
+          <span class="date">Oct 2026</span>
+        </div>
+        <ul>
+          <li><b>Smarter Profile Detection:</b> Improved browser detection accuracy and filtered out non-browser folders.</li>
+        </ul>
+      </div>
+
+      <div class="rel">
+        <div class="rel-head">
+          <span class="ver">Version 1.2.0</span>
+          <span class="date">Oct 2026</span>
+        </div>
+        <ul>
+          <li><b>Icon &amp; Update Polish:</b> Multi-size app icon improvements and cleaner in-app update checks.</li>
+        </ul>
+      </div>
+
+      <div class="rel">
+        <div class="rel-head">
+          <span class="ver">Version 1.1.0</span>
+          <span class="tag">Deep Cleaning</span>
+          <span class="date">Oct 2026</span>
+        </div>
+        <ul>
+          <li><b>Full Profile Reset Mode:</b> Optional advanced reset with double confirmation (off by default).</li>
+          <li><b>Gentle Browser Close &amp; Expanded Targets:</b> Improved closing reliability plus deeper cache, session, and site-data coverage.</li>
+          <li><b>Persistent Settings:</b> Remember selected browsers, categories, and protected browsers across restarts.</li>
         </ul>
       </div>
 
