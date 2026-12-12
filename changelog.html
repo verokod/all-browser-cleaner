@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Changelog — All Browser Cleaner (v1.0 → v4.1)</title>
+<meta name="description" content="Complete release history and changelog for All Browser Cleaner from v1.0 to v4.1 — native Rust rewrite under 10 MB, Quick Clean, Keep-List, and Backup &amp; Restore.">
+<link rel="icon" href="/all-browser-cleaner/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/all-browser-cleaner/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/all-browser-cleaner/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/all-browser-cleaner/apple-touch-icon.png">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:"Segoe UI", Arial, sans-serif; color:#1e293b; background:#f8fafc; line-height:1.6; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  header { background:#0f2a43; color:#fff; padding:14px 0; }
+  header .wrap { display:flex; justify-content:space-between; align-items:center; }
+  .brand { font-size:20px; font-weight:700; letter-spacing:1px; }
+  .brand span { color:#7dd3fc; }
+  .brand a { color:#fff; text-decoration:none; }
+  nav a { color:#cbd5e1; text-decoration:none; margin-left:22px; font-size:14px; }
+  nav a:hover { color:#fff; }
+  .pagehead { background:linear-gradient(180deg,#0f2a43,#164e7e); color:#fff; padding:42px 0 36px; }
+  .pagehead h1 { font-size:32px; }
+  .pagehead p { color:#bae6fd; margin-top:6px; max-width:660px; }
+
+  main { padding:38px 0 8px; }
+  .timeline { position:relative; max-width:820px; padding-left:28px; border-left:2px solid #cbd5e1; margin-left:8px; }
+  .rel { position:relative; background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:20px 22px; margin-bottom:20px; }
+  .rel::before { content:""; position:absolute; left:-36px; top:24px; width:14px; height:14px; border-radius:50%; background:#94a3b8; border:3px solid #f8fafc; }
+  .rel.latest { border-color:#7dd3fc; box-shadow:0 6px 20px rgba(15,42,67,.06); }
+  .rel.latest::before { background:#22c55e; box-shadow:0 0 0 3px rgba(34,197,94,.22); }
+  .rel-head { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:10px; }
+  .ver { font-size:19px; font-weight:700; color:#0f2a43; margin-right:4px; }
+  .date { font-size:12.5px; color:#64748b; font-weight:600; margin-left:auto; }
+  .tag { font-size:12px; font-weight:700; padding:2px 10px; border-radius:999px; background:#e0f2fe; color:#0369a1; }
+  .tag.new { background:#dcfce7; color:#166534; }
+  .rel ul { margin:0 0 0 20px; color:#475569; font-size:14.5px; }
+  .rel li { margin-bottom:6px; }
+
+  .cta-box { margin-top:28px; max-width:820px; background:#0f2a43; color:#e2e8f0; border-radius:12px; padding:24px 26px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; }
+  .cta-box h2 { color:#fff; font-size:21px; margin-bottom:4px; }
+  .cta-box p { color:#bae6fd; font-size:14px; margin:0; }
+  .cta-btns { display:flex; flex-wrap:wrap; gap:10px; }
+  .btn { display:inline-flex; align-items:center; gap:7px; padding:11px 20px; border-radius:8px; font-size:14px; font-weight:600; text-decoration:none; }
+  .btn-main { background:#22c55e; color:#fff; }
+  .btn-main:hover { background:#16a34a; }
+  .btn-alt { border:1px solid #7dd3fc; color:#fff; }
+  .btn-alt:hover { background:rgba(125,211,252,.14); }
+
+  a { color:#0369a1; }
+  footer { margin-top:56px; background:#0b1e30; color:#94a3b8; padding:26px 0; font-size:13px; text-align:center; }
+  footer a { color:#7dd3fc; text-decoration:none; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand"><a href="/all-browser-cleaner/">VERO<span>KOD</span></a></div>
+    <nav>
+      <a href="/all-browser-cleaner/#features">Features</a>
+      <a href="/all-browser-cleaner/#browsers">Browsers</a>
+      <a href="/all-browser-cleaner/#download">Download</a>
+      <a href="/all-browser-cleaner/faq">FAQ</a>
+      <a href="/all-browser-cleaner/about">About</a>
+      <a href="/all-browser-cleaner/privacy">Privacy</a>
+      <a href="/all-browser-cleaner/advertise" style="color:#7dd3fc;border:1px solid rgba(125,211,252,.45);padding:5px 12px;border-radius:999px;">Advertise With Us</a>
+    </nav>
+  </div>
+</header>
+
+<div class="pagehead">
+  <div class="wrap">
+    <h1>Changelog &amp; Release History</h1>
+    <p>Every major milestone from v1.0 to v4.1 — built openly for speed, safety, and privacy on Windows.</p>
+  </div>
+</div>
+
+<main>
+  <div class="wrap">
+    <div class="timeline">
+      <div class="rel latest">
+        <div class="rel-head">
+          <span class="ver">Version 4.1.0</span>
+          <span class="tag new">Latest Release</span>
+          <span class="tag">Microsoft Store &amp; Setup (.exe)</span>
+          <span class="date">Dec 2026</span>
+        </div>
+        <ul>
+          <li><b>High-Resolution App &amp; Store Icons:</b> Updated all MSIX tiles, Start Menu, and taskbar PNG assets.</li>
+          <li><b>Direct Store Review Notification:</b> Notification Bell buttons now support launching the Microsoft Store review dialog directly.</li>
+          <li><b>Sponsor Info Modal Upgrade:</b> Added a direct <i>Contact Us</i> email action alongside the website link.</li>
+          <li><b>Neutral English Packaging:</b> Streamlined Store manifest (<code>en</code>) for clean global availability.</li>
+        </ul>
+      </div>
+
+      <div class="rel">
+        <div class="rel-head">
+          <span class="ver">Version 4.0.0</span>
+          <span class="tag">Major Native Rewrite</span>
+          <span class="date">Dec 2026</span>
+        </div>
+        <ul>
+          <li><b>3x Smaller &amp; Faster (Under 10 MB):</b> Rebuilt from ~33 MB down to under 10 MB on Rust + WebView2 (Tauri 2) for instant launch and low memory use.</li>
+          <li><b>Brand-New Modern Interface:</b> Clean responsive dashboard with left navigation, right Quick-Clean cockpit, and updated About &amp; Ko-fi support cards.</li>
+          <li><b>Instant Ctrl+Alt+C Quick Clean:</b> Trigger background cleaning across your live selected browsers, profiles, and time range with one global hotkey.</li>
+          <li><b>Pre-Clean Backup &amp; Restore:</b> Safely back up browser profiles to <i>Documents</i> before cleaning and restore them anytime.</li>
+          <li><b>Keep-List Cookie Protection:</b> Stay signed in on trusted websites while wiping tracking cookies everywhere else.</li>
+          <li><b>In-App Notification Bell:</b> Clean update alerts and tips with Refresh and Dismiss controls.</li>
+        </ul>
+      </div>
+
+      <div class="rel">
+        <div class="rel-head">
+          <span class="ver">Version 3.0.0</span>
+          <span class="tag">Automation &amp; Safety</span>
+          <span class="date">Nov 2026</span>
+        </div>
+        <ul>
+          <li><b>One-Click DNS Cache Flush:</b> Clear the Windows DNS resolver cache alongside browser junk.</li>
+          <li><b>Scheduled Automatic Cleaning:</b> Daily or weekly unattended cleaning routines via Windows Task Scheduler.</li>
+          <li><b>Smart Junk Preview:</b> Scan in real time and see exact reclaimable MB per browser before cleaning.</li>
+          <li><b>Full Profile Reset &amp; Protect Lock:</b> Shield primary browsers (Microsoft Edge protected by default) and reset secondary profiles safely.</li>
+          <li><b>Clean Installer Payload:</b> Streamlined setup package with <i>README.txt</i>, <i>LICENSE.txt</i>, and official shortcuts.</li>
+        </ul>
+      </div>
+
+      <div class="rel">
+        <div class="rel-head">
+          <span class="ver">Version 2.0.0</span>
+          <span class="tag">Expanded Browsers</span>
+          <span class="date">Nov 2026</span>
+        </div>
+        <ul>
+          <li><b>More Browsers Supported:</b> Added DuckDuckGo Browser, Vivaldi, Opera, and custom manual browser paths.</li>
+          <li><b>3-Column Cleaning History &amp; Export:</b> Persistent cleanup log tracking date, browsers cleaned, and freed disk space.</li>
+          <li><b>Inno Setup Windows Installer:</b> Classic installer with Start Menu &amp; Desktop shortcuts alongside portable builds.</li>
+        </ul>
+      </div>
+
+      <div class="rel">
+        <div class="rel-head">
+          <span class="ver">Version 1.0.0</span>
+          <span class="tag">Initial Release</span>
+          <span class="date">Oct 2026</span>
+        </div>
+        <ul>
+          <li><b>First Public Launch:</b> One-click multi-browser cleaning for Google Chrome, Microsoft Edge, Brave, and Mozilla Firefox.</li>
+          <li><b>Microsoft Store Certified:</b> Passed Store certification (MSIX <code>runFullTrust</code>) as a private, zero-telemetry Windows utility.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-box">
+      <div>
+        <h2>Get the Latest Release (v4.1.0)</h2>
+        <p>Free for Windows 10 &amp; 11 — under 10 MB, no sign-up, and no telemetry.</p>
+      </div>
+      <div class="cta-btns">
+        <a class="btn btn-main" href="https://apps.microsoft.com/detail/9PJS3WD4TS8R">Microsoft Store</a>
+        <a class="btn btn-alt" href="https://github.com/verokod/all-browser-cleaner/releases">GitHub Releases</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    © 2026 Verokod — All Browser Cleaner &nbsp;•&nbsp; <a href="/all-browser-cleaner/about">About</a> &nbsp;•&nbsp; <a href="/all-browser-cleaner/faq">FAQ</a> &nbsp;•&nbsp; <a href="/all-browser-cleaner/changelog">Changelog</a> &nbsp;•&nbsp; <a href="/all-browser-cleaner/privacy">Privacy Policy</a> &nbsp;•&nbsp; <a href="/all-browser-cleaner/terms">Terms of Use</a> &nbsp;•&nbsp; <a href="/all-browser-cleaner/advertise">Advertise</a> &nbsp;•&nbsp; <a href="https://github.com/verokod/all-browser-cleaner">GitHub</a> &nbsp;•&nbsp; <a href="https://ko-fi.com/verokod">Support on Ko-fi</a><br>
+    Advertising &amp; sponsorship: <a href="/all-browser-cleaner/advertise">Advertise with us</a> &nbsp;•&nbsp; <a href="mailto:verokod.support@gmail.com">verokod.support@gmail.com</a>
+  </div>
+</footer>
+
+</body>
+</html>
