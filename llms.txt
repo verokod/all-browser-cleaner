@@ -1,28 +1,33 @@
 # All Browser Cleaner
 
-> Clean history, cookies, cache, and site data from every installed Windows browser in one click — 100% private and local on your PC.
+> Clean history, cookies, cache, and site data from every installed Windows browser in one click. Private by design — cleaning runs locally on your PC, with no accounts and no telemetry.
 
-By Verokod (https://github.com/verokod)
+Developed by Verokod (https://github.com/verokod)
 
 ## Key Facts
-- **Platform:** Windows 10 & Windows 11
-- **Version:** 4.1.0 (Tauri / Rust + WebView2, under 10 MB)
-- **Price:** Free, no sign-up, zero ads/tracking telemetry
-- **Privacy:** 100% on-device cleaning; no browsing data, history, or usage telemetry ever leaves the user's PC.
+- **Platform:** Windows 10 & Windows 11 (64-bit)
+- **Latest Version:** 4.1.1 (Under 10 MB)
+- **Price:** Free, no sign-up required
+- **Privacy:** Local on-device cleaning; no browsing history, cookies, usage data, or telemetry is ever collected or uploaded.
+- **Transparency:** The app displays small, clearly labelled static sponsor banners fetched from Verokod's public GitHub repository; fetching a banner sends no user or device information.
 
 ## Core Features
-- **Automatic Browser Detection:** Detects 40+ Chromium and Firefox-based browsers including Google Chrome, Microsoft Edge, Brave, Mozilla Firefox, Opera, Vivaldi, DuckDuckGo, Waterfox, LibreWolf, and custom/portable profiles.
-- **One-Click & Selective Cleaning:** Clean history, downloads, cookies, cache, site storage, site permissions, and autofill data. Bookmarks and extensions are never removed.
-- **Ctrl+Alt+C Quick Clean:** Instant background cleaning using selected browsers and time range.
-- **Pre-Clean Backup & Restore:** Back up browser profiles before cleaning and restore anytime.
-- **Protect Lock & Keep-List:** Lock primary browsers so they are never cleaned or closed, and keep cookies/sessions for trusted sites.
-- **One-Click DNS Cache Flush:** Clear Windows DNS resolver cache alongside browser cleanup.
+- **Automatic Browser Detection:** Detects installed Chromium and Firefox-based browsers including Google Chrome, Microsoft Edge, Brave, Mozilla Firefox, Opera, Vivaldi, DuckDuckGo, and custom or portable profiles. Unticked browsers are never closed or modified.
+- **One-Click & Selective Cleaning:** Clear browsing & download history, cookies, cached images & files, site storage, site permissions, and autofill data. Bookmarks and extensions are never removed during normal cleaning; saved passwords and extension storage are off by default and require extra confirmation.
+- **Smart Junk Preview:** Scan and view reclaimable disk space per browser before cleaning.
+- **Ctrl+Alt+C Quick Clean:** Minimize to System Tray and trigger instant background cleaning across your selected browsers and time range with one global hotkey.
+- **Pre-Clean Backup & Restore:** Back up browser profiles to Documents before cleaning and restore them anytime.
+- **Protect Lock & Keep-List:** Lock primary browsers (Microsoft Edge protected by default) so they cannot be cleaned, and keep login cookies for trusted websites while wiping tracking cookies elsewhere.
+- **Automation & Network:** Optional daily/weekly scheduled cleaning, one-click Windows DNS resolver cache flush, 3-column Cleaning History with export, and in-app Notification Bell updates.
+- **Full Profile Reset (Advanced):** Optional deep profile reset with double confirmation for a completely clean slate.
 
 ## Official Links
 - **Website:** https://verokod.github.io/all-browser-cleaner/
 - **Microsoft Store:** https://apps.microsoft.com/detail/9PJS3WD4TS8R
 - **Direct Installer (.exe):** https://github.com/verokod/all-browser-cleaner/releases/latest/download/AllBrowserCleanerSetup.exe
-- **Changelog:** https://verokod.github.io/all-browser-cleaner/changelog.html
-- **FAQ:** https://verokod.github.io/all-browser-cleaner/faq.html
-- **Privacy Policy:** https://verokod.github.io/all-browser-cleaner/privacy.html
+- **Changelog:** https://verokod.github.io/all-browser-cleaner/changelog
+- **FAQ:** https://verokod.github.io/all-browser-cleaner/faq
+- **Privacy Policy:** https://verokod.github.io/all-browser-cleaner/privacy
+- **Advertise With Us:** https://verokod.github.io/all-browser-cleaner/advertise
+- **GitHub Repository:** https://github.com/verokod/all-browser-cleaner
 - **Support / Contact:** verokod.support@gmail.com
