@@ -1,4 +1,4 @@
-# All Browser Cleaner
+﻿# All Browser Cleaner
 
 **Every browser. One click. Completely clean.**
 
@@ -11,11 +11,11 @@ By **[Verokod](https://github.com/verokod)**
 ## Download
 
 - <img src="logo-microsoft.svg" width="15" alt=""> **[Get it from Microsoft Store](https://apps.microsoft.com/detail/9PJS3WD4TS8R)** — signed by Microsoft; installs and updates through the Store.
-- <img src="icon-download.svg" width="15" alt=""> **[Download AllBrowserCleanerSetup.exe (v4.0.0)](https://github.com/verokod/all-browser-cleaner/releases/latest/download/AllBrowserCleanerSetup.exe)** — official Windows installer (Tauri / Rust + WebView2).
+- <img src="icon-download.svg" width="15" alt=""> **[Download AllBrowserCleanerSetup.exe (v4.1.0)](https://github.com/verokod/all-browser-cleaner/releases/latest/download/AllBrowserCleanerSetup.exe)** — official Windows installer (Tauri / Rust + WebView2).
 
 Free • Windows 10 & 11 • No sign-up
 
-## What's New in Version 4.0.0
+## What's New in Version 4.1.0
 
 - **3x Smaller & Faster (Under 10 MB!)** — Rebuilt from ~33 MB down to under 10 MB for instant launch and ultra-light memory usage.
 - **Brand-New Modern Interface** — Clean, responsive design built natively for Windows 10 & 11.
