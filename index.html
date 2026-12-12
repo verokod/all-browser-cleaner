@@ -23,6 +23,8 @@
   .brand span { color:#7dd3fc; }
   nav a { color:#cbd5e1; text-decoration:none; margin-left:22px; font-size:14px; }
   nav a:hover { color:#fff; }
+  nav a.nav-ad { border-left:1px solid rgba(255,255,255,.22); padding-left:20px; color:#7dd3fc; font-weight:600; transition:color .15s; }
+  nav a.nav-ad:hover { color:#fff; }
   .hero { background:linear-gradient(180deg,#0f2a43,#164e7e); color:#fff; text-align:center; padding:64px 0 56px; }
   .hero h1 { font-size:44px; margin-bottom:10px; }
   .hero .tag { font-size:21px; color:#bae6fd; margin-bottom:14px; }
@@ -55,6 +57,8 @@
   .shot figcaption { font-size:13px; color:#64748b; padding:10px 4px 2px; }
   .contact { text-align:center; }
   .contact p { max-width:640px; margin:0 auto 10px; color:#475569; }
+  .contact a { color:#0369a1; text-decoration:none; font-weight:600; }
+  .contact a:hover { text-decoration:underline; }
   section.alt { background:#e9f1f7; padding:48px 0 40px; }
   .browsers span { display:inline-flex; align-items:center; gap:8px; }
   .browsers span img { width:18px; height:18px; display:block; }
@@ -76,7 +80,7 @@
       <a href="/all-browser-cleaner/faq">FAQ</a>
       <a href="/all-browser-cleaner/about">About</a>
       <a href="/all-browser-cleaner/privacy">Privacy</a>
-      <a href="/all-browser-cleaner/advertise" style="color:#7dd3fc;border:1px solid rgba(125,211,252,.45);padding:5px 12px;border-radius:999px;">Advertise With Us</a>
+      <a href="/all-browser-cleaner/advertise" class="nav-ad">Advertise With Us</a>
     </nav>
   </div>
 </header>
@@ -173,15 +177,25 @@
 <section class="contact alt">
   <div class="wrap">
     <h2>Questions or feedback?</h2>
-    <p>Most answers are in the <a href="/all-browser-cleaner/faq">FAQ</a>. For anything else — bugs, ideas, sponsorship — write to us at <a href="mailto:verokod.support@gmail.com">verokod.support@gmail.com</a>. We read every message.</p>
+    <p>Most answers are in the <a href="/all-browser-cleaner/faq">FAQ</a>. For anything else — bugs, ideas, sponsorship — write to our <a href="mailto:verokod.support@gmail.com">support email</a>. We read every message.</p>
     <p>If All Browser Cleaner saves you time, you can support its development on <a href="https://ko-fi.com/verokod">Ko-fi</a> — completely voluntary, always.</p>
   </div>
 </section>
 
 <footer>
-  <div class="wrap">
-    © 2026 Verokod — All Browser Cleaner &nbsp;•&nbsp; <a href="/all-browser-cleaner/about">About</a> &nbsp;•&nbsp; <a href="/all-browser-cleaner/faq">FAQ</a> &nbsp;•&nbsp; <a href="/all-browser-cleaner/changelog">Changelog</a> &nbsp;•&nbsp; <a href="/all-browser-cleaner/privacy">Privacy Policy</a> &nbsp;•&nbsp; <a href="/all-browser-cleaner/terms">Terms of Use</a> &nbsp;•&nbsp; <a href="https://github.com/verokod/all-browser-cleaner">GitHub</a> &nbsp;•&nbsp; <a href="https://ko-fi.com/verokod">Support on Ko-fi</a><br>
-    Advertising &amp; sponsorship: <a href="/all-browser-cleaner/advertise">Advertise with us</a> &nbsp;•&nbsp; <a href="mailto:verokod.support@gmail.com">verokod.support@gmail.com</a>
+  <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;text-align:left;">
+    <div>
+      <div style="font-size:15px;font-weight:700;letter-spacing:1px;color:#fff;">VERO<span style="color:#7dd3fc;">KOD</span></div>
+      <div style="color:#64748b;font-size:12.5px;margin-top:2px;">© 2026 Verokod — All Browser Cleaner</div>
+    </div>
+    <div style="text-align:right;line-height:1.8;">
+      <div>
+        <a href="/all-browser-cleaner/about">About</a> &nbsp;•&nbsp; <a href="/all-browser-cleaner/faq">FAQ</a> &nbsp;•&nbsp; <a href="/all-browser-cleaner/changelog">Changelog</a> &nbsp;•&nbsp; <a href="/all-browser-cleaner/privacy">Privacy Policy</a> &nbsp;•&nbsp; <a href="/all-browser-cleaner/terms">Terms of Use</a>
+      </div>
+      <div>
+        <a href="/all-browser-cleaner/advertise">Advertise With Us</a> &nbsp;•&nbsp; <a href="https://github.com/verokod/all-browser-cleaner">GitHub</a> &nbsp;•&nbsp; <a href="https://ko-fi.com/verokod">Support on Ko-fi</a> &nbsp;•&nbsp; <a href="mailto:verokod.support@gmail.com">verokod.support@gmail.com</a>
+      </div>
+    </div>
   </div>
 </footer>
 
