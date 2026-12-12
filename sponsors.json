@@ -1,5 +1,5 @@
 {
-  "config_version": 347,
+  "config_version": 348,
   "footer_text": "Sponsored • Learn more ℹ",
   "remote_config_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/sponsors.json",
   "spot_1_header": {
@@ -81,7 +81,7 @@
   },
   "notifications": [
     {
-      "id": "notif-v40-launch",
+      "id": "notif-v41-launch",
       "enabled": true,
       "title": "Welcome to All Browser Cleaner v4.1",
       "message": "Rebuilt 3x lighter (under 10 MB) with Pre-Clean Backup & Restore, Keep-List, and instant Ctrl+Alt+C Quick Clean.",
@@ -89,7 +89,7 @@
       "url": "https://verokod.github.io/all-browser-cleaner/"
     },
     {
-      "id": "notif-v40-rate",
+      "id": "notif-v41-rate",
       "enabled": true,
       "title": "Enjoying All Browser Cleaner?",
       "message": "Free, private by design, and built with zero tracking. A quick rating on Microsoft Store helps more users discover the app!",
