@@ -1,30 +1,35 @@
 # Security Policy
 
-## Supported Versions
+## Supported versions
 
-Security updates and bug fixes are actively provided for the latest release of **All Browser Cleaner**:
+Security fixes are provided for the latest release of All Browser Cleaner. If you are on an older version, please update to the latest release first — many issues are already fixed there.
 
-| Version | Supported |
-| ------- | --------- |
-| 4.1.x   | Yes       |
-| 4.0.x   | Upgrade to 4.1.x |
-| < 4.0   | No        |
+- Latest release: supported
+- Older releases: please upgrade
 
-## Privacy & Local Execution
-- **Local Cleaning:** All browser scanning, cleaning, backup, and restore operations execute locally on your Windows PC.
-- **Zero Telemetry:** All Browser Cleaner collects no personal data, requires no sign-up, and never uploads browsing history, cookies, or usage analytics.
-- **Network Access:** The only outbound network requests are fetching static sponsor banner assets/configuration (`sponsors.json`) and checking for app updates from Verokod's public GitHub repository. No user or device identifiers are transmitted.
+Latest version and release history: https://verokod.github.io/all-browser-cleaner/changelog
 
-## Reporting a Vulnerability
-If you discover a security, privacy, or data-safety issue, please **do not** open a public GitHub issue. Report it privately so we can investigate and patch it before public disclosure:
+## How the app handles your data
 
-- **Security Contact:** verokod.support@gmail.com
-- **Subject Line:** `[Security] All Browser Cleaner — <short description>`
-- **Non-Sensitive Bug Reports:** https://github.com/verokod/all-browser-cleaner/issues
+- All browser scanning, cleaning, backup and restore operations run locally on your Windows PC.
+- All Browser Cleaner collects no personal data, requires no sign-up, and never uploads browsing history, cookies or usage analytics. There is no telemetry.
+- The only outbound network requests are fetching the small, clearly labelled sponsor banners and their configuration (`sponsors.json`), and checking for app updates, both from Verokod's public GitHub repository. No user or device identifiers are transmitted.
+- Bookmarks and extensions are never removed by normal cleaning. Saved passwords and extension storage stay off by default and require extra confirmation before they can be selected.
 
-### What to Include
-- The All Browser Cleaner version and Windows version you are running
-- Clear steps to reproduce the issue (and screenshots or logs if relevant)
-- Potential impact or affected browser/profile paths
+## Reporting a vulnerability
 
-We review every security report promptly and aim to respond within **48 hours**.
+If you find a security, privacy or data-safety issue, please do not open a public GitHub issue. Report it privately first so it can be investigated and fixed before public disclosure.
+
+- Email: verokod.support@gmail.com
+- Subject: `[Security] All Browser Cleaner — <short description>`
+
+Please include:
+
+- The All Browser Cleaner version and your Windows version
+- Clear steps to reproduce the issue
+- What could go wrong because of it (impact), and which browser or profile is affected
+- Screenshots or logs, if relevant — please remove any personal information from them first
+
+Every report is read. We will confirm receipt, investigate, and let you know the outcome. Please give us reasonable time to fix the issue before disclosing it publicly.
+
+For non-sensitive bugs and feature requests, use GitHub Issues instead: https://github.com/verokod/all-browser-cleaner/issues

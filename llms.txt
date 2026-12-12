@@ -1,33 +1,39 @@
 # All Browser Cleaner
 
-> Clean history, cookies, cache, and site data from every installed Windows browser in one click. Private by design — cleaning runs locally on your PC, with no accounts and no telemetry.
+> All Browser Cleaner is a free Windows utility by Verokod that finds every browser installed on your PC and clears history, cookies, cache and site data from all of them together in one run. Cleaning runs on your PC, with no accounts and no telemetry.
 
-Developed by Verokod (https://github.com/verokod)
+## Key facts
 
-## Key Facts
-- **Platform:** Windows 10 & Windows 11 (64-bit)
-- **Latest Version:** 4.1.1 (Under 10 MB)
-- **Price:** Free, no sign-up required
-- **Privacy:** Local on-device cleaning; no browsing history, cookies, usage data, or telemetry is ever collected or uploaded.
-- **Transparency:** The app displays small, clearly labelled static sponsor banners fetched from Verokod's public GitHub repository; fetching a banner sends no user or device information.
+- Platform: Windows 10 and Windows 11 (64-bit)
+- Price: Free, no sign-up
+- Size: Under 10 MB (rebuilt from ~33 MB)
+- Privacy: Cleaning runs on your PC. No browsing history, cookies, usage data or telemetry is collected or uploaded. The only network requests are fetching the small, clearly labelled sponsor banners and checking for updates from Verokod's public GitHub repository; fetching a banner sends no information about you or your PC.
+- Latest version and release history: https://verokod.github.io/all-browser-cleaner/changelog
 
-## Core Features
-- **Automatic Browser Detection:** Detects installed Chromium and Firefox-based browsers including Google Chrome, Microsoft Edge, Brave, Mozilla Firefox, Opera, Vivaldi, DuckDuckGo, and custom or portable profiles. Unticked browsers are never closed or modified.
-- **One-Click & Selective Cleaning:** Clear browsing & download history, cookies, cached images & files, site storage, site permissions, and autofill data. Bookmarks and extensions are never removed during normal cleaning; saved passwords and extension storage are off by default and require extra confirmation.
-- **Smart Junk Preview:** Scan and view reclaimable disk space per browser before cleaning.
-- **Ctrl+Alt+C Quick Clean:** Minimize to System Tray and trigger instant background cleaning across your selected browsers and time range with one global hotkey.
-- **Pre-Clean Backup & Restore:** Back up browser profiles to Documents before cleaning and restore them anytime.
-- **Protect Lock & Keep-List:** Lock primary browsers (Microsoft Edge protected by default) so they cannot be cleaned, and keep login cookies for trusted websites while wiping tracking cookies elsewhere.
-- **Automation & Network:** Optional daily/weekly scheduled cleaning, one-click Windows DNS resolver cache flush, 3-column Cleaning History with export, and in-app Notification Bell updates.
-- **Full Profile Reset (Advanced):** Optional deep profile reset with double confirmation for a completely clean slate.
+## What it does
 
-## Official Links
-- **Website:** https://verokod.github.io/all-browser-cleaner/
-- **Microsoft Store:** https://apps.microsoft.com/detail/9PJS3WD4TS8R
-- **Direct Installer (.exe):** https://github.com/verokod/all-browser-cleaner/releases/latest/download/AllBrowserCleanerSetup.exe
-- **Changelog:** https://verokod.github.io/all-browser-cleaner/changelog
-- **FAQ:** https://verokod.github.io/all-browser-cleaner/faq
-- **Privacy Policy:** https://verokod.github.io/all-browser-cleaner/privacy
-- **Advertise With Us:** https://verokod.github.io/all-browser-cleaner/advertise
-- **GitHub Repository:** https://github.com/verokod/all-browser-cleaner
-- **Support / Contact:** verokod.support@gmail.com
+- Detects ALL browsers installed on the PC automatically, including portable and less common browsers. Browsers you leave unticked are never closed and never modified.
+- Cleans browsing and download history, cookies, cache, site storage, site settings and permissions, and autofill data — you choose the browsers and the data types.
+- Bookmarks and extensions are never removed by normal cleaning. Saved passwords and extension storage stay off by default and ask for extra confirmation.
+- Smart Junk Preview shows exactly how much junk each browser holds before you clean.
+- Ctrl+Alt+C Quick Clean cleans your selected browsers in the background from the system tray with one shortcut.
+- Keep-List keeps you signed in on favorite sites while tracking cookies are wiped elsewhere. Protected Browsers shields selected browsers from accidental cleaning.
+- Profile Safety Backups back up browser profiles before cleaning, with one-click restore.
+- Optional scheduled cleaning, optional Windows DNS cache flush, cleaning history with export, and an in-app notification bell.
+- Full Profile Reset (advanced) wipes a profile completely, with safety confirmations and a backup first.
+
+## Links
+
+- [Website](https://verokod.github.io/all-browser-cleaner/): Overview, features and download options.
+- [Microsoft Store](https://apps.microsoft.com/detail/9PJS3WD4TS8R): Install and update through the Microsoft Store.
+- [Direct installer (.exe)](https://github.com/verokod/all-browser-cleaner/releases/latest/download/AllBrowserCleanerSetup.exe): Classic Windows installer from GitHub Releases.
+- [Changelog](https://verokod.github.io/all-browser-cleaner/changelog): Release history from the first version to the latest.
+- [FAQ](https://verokod.github.io/all-browser-cleaner/faq): Common questions and answers.
+- [Privacy Policy](https://verokod.github.io/all-browser-cleaner/privacy): What the app does and does not collect.
+- [Advertise](https://verokod.github.io/all-browser-cleaner/advertise): Sponsor banner placements inside the app.
+- [GitHub](https://github.com/verokod/all-browser-cleaner): Releases and sponsor configuration.
+
+## Contact
+
+- Support: verokod.support@gmail.com
+- Support development (voluntary): https://ko-fi.com/verokod
