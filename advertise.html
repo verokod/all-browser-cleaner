@@ -28,10 +28,10 @@
   .hero h1 { font-size:36px; margin-bottom:10px; }
   .hero p { color:#e2e8f0; max-width:650px; margin:0 auto 22px; font-size:16px; }
   .btn { display:inline-flex; align-items:center; gap:8px; padding:12px 26px; border-radius:8px; font-size:15px; font-weight:600; text-decoration:none; margin:4px; cursor:pointer; border:none; }
-  .btn-main { background:#ffffff; color:#0f2a43; box-shadow:0 4px 14px rgba(0,0,0,.18); }
-  .btn-main:hover { background:#e0f2fe; }
+  .btn-main { background:#ffffff; color:#0f2a43; box-shadow:0 4px 14px rgba(0,0,0,.18); transition:transform .15s ease, box-shadow .15s ease, background .15s ease; }
+  .btn-main:hover { background:#f0f9ff; transform:translateY(-2px); box-shadow:0 8px 22px rgba(0,0,0,.28); }
   .btn-alt { background:transparent; color:#fff; border:1px solid #7dd3fc; }
-  .btn-alt:hover { background:rgba(125,211,252,.15); }
+  .btn-alt:hover { background:rgba(125,211,252,.15); transform:translateY(-2px); }
   .hero-pills { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:20px; }
   .hero-pills span { background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.16); color:#bae6fd; font-size:13px; font-weight:600; padding:5px 12px; border-radius:999px; }
 

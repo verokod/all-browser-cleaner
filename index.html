@@ -30,10 +30,10 @@
   .hero .tag { font-size:21px; color:#bae6fd; margin-bottom:14px; }
   .hero p { max-width:640px; margin:0 auto 28px; color:#e2e8f0; }
   .btn { display:inline-flex; align-items:center; gap:9px; padding:13px 28px; border-radius:8px; font-size:16px; font-weight:600; text-decoration:none; margin:4px; }
-  .btn-main { background:#ffffff; color:#0f2a43; box-shadow:0 4px 14px rgba(0,0,0,.18); }
-  .btn-main:hover { background:#e0f2fe; }
+  .btn-main { background:#ffffff; color:#0f2a43; box-shadow:0 4px 14px rgba(0,0,0,.18); transition:transform .15s ease, box-shadow .15s ease, background .15s ease; }
+  .btn-main:hover { background:#f0f9ff; transform:translateY(-2px); box-shadow:0 8px 22px rgba(0,0,0,.28); }
   .btn-alt { background:transparent; color:#fff; border:1px solid #7dd3fc; }
-  .btn-alt:hover { background:rgba(125,211,252,.15); }
+  .btn-alt:hover { background:rgba(125,211,252,.15); transform:translateY(-2px); }
   .hero .meta { margin-top:16px; font-size:13px; color:#94a3b8; }
   section { padding:48px 0 8px; }
   h2 { font-size:26px; color:#0f2a43; margin-bottom:8px; }
@@ -166,7 +166,7 @@
       <li><b>Tick the browsers and data types</b> you want to clean. Unticked browsers are never closed or modified.</li>
       <li><b>Click Clean.</b> Selected browsers are closed gently, cleaned, and a summary shows what was removed and how much space was freed.</li>
     </ol>
-    <div class="note"><b>Install note (direct .exe download only):</b> the .exe installer is new software, so Windows SmartScreen may show “Windows protected your PC” on first run. Click <b>More info</b> → <b>Run anyway</b> to continue. The Microsoft Store version does not show this warning.</div>
+    <div class="note"><b>Install note (direct .exe download only):</b> the .exe installer is new software, so Windows SmartScreen may show “Windows protected your PC” on first run. Click <b>More info</b> <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg> <b>Run anyway</b> to continue. The Microsoft Store version does not show this warning.</div>
     <div class="privacy">
       <h2>Private by design</h2>
       <p>All cleaning happens on your own PC. All Browser Cleaner collects no data, has no accounts, and uploads nothing — your browsing data never leaves your machine. One honest exception to "offline": the small sponsor banners shown inside the app are downloaded from our public page on GitHub. Downloading a banner sends no information about you or your PC.</p>
