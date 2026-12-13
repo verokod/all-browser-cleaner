@@ -27,6 +27,9 @@
   nav a.nav-ad:hover { color:#fff; }
   .hero { background:linear-gradient(180deg,#0f2a43,#164e7e); color:#fff; text-align:center; padding:64px 0 56px; }
   .hero h1 { font-size:44px; margin-bottom:10px; }
+  .hero-title-row { display:inline-flex; align-items:center; justify-content:center; gap:14px; margin-bottom:10px; flex-wrap:wrap; }
+  .hero-title-row h1 { margin-bottom:0; }
+  .hero-app-logo { width:46px; height:46px; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,.28); object-fit:contain; flex-shrink:0; }
   .hero .tag { font-size:21px; color:#bae6fd; margin-bottom:14px; }
   .hero p { max-width:640px; margin:0 auto 28px; color:#e2e8f0; }
   .btn { display:inline-flex; align-items:center; gap:9px; padding:13px 28px; border-radius:8px; font-size:16px; font-weight:600; text-decoration:none; margin:4px; }
@@ -87,7 +90,10 @@
 
 <div class="hero" id="download">
   <div class="wrap">
-    <h1>All Browser Cleaner</h1>
+    <div class="hero-title-row">
+      <img class="hero-app-logo" src="app-logo.png" width="46" height="46" alt="All Browser Cleaner icon">
+      <h1>All Browser Cleaner</h1>
+    </div>
     <div class="tag">Every browser. One click. Completely clean.</div>
     <p>All Browser Cleaner finds every browser installed on your PC and clears its history, cookies, cache and site data together — in a single run. No browser left behind, no manual digging through settings.</p>
     <a class="btn btn-main" href="https://apps.microsoft.com/detail/9PJS3WD4TS8R"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect width="7.4" height="7.4" fill="#f25022"/><rect x="8.6" width="7.4" height="7.4" fill="#7fba00"/><rect y="8.6" width="7.4" height="7.4" fill="#00a4ef"/><rect x="8.6" y="8.6" width="7.4" height="7.4" fill="#ffb900"/></svg>Get it from Microsoft Store</a>
