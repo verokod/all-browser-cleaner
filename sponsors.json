@@ -1,5 +1,5 @@
 {
-  "config_version": 350,
+  "config_version": 351,
   "footer_text": "Sponsored • Learn more ℹ",
   "remote_config_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/sponsors.json",
   "spot_1_header": {
@@ -18,7 +18,7 @@
       {
         "image_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/banner_spot1s.png",
         "local_image": "banner_spot1s.png",
-        "target_url": "https://youtube.com/@NaamJapVoiceCounter",
+        "target_url": "https://youtube.com/@NaamJapVoiceCounter?utm_source=allbrowsercleaner&utm_medium=desktop_banner&utm_campaign=spot1_header",
         "bg_color": "#102a43"
       }
     ],
@@ -41,7 +41,7 @@
       {
         "image_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/banner_spot2s.png",
         "local_image": "banner_spot2s.png",
-        "target_url": "https://instagram.com/naamjapvoicecounter",
+        "target_url": "https://instagram.com/naamjapvoicecounter?utm_source=allbrowsercleaner&utm_medium=desktop_banner&utm_campaign=spot2_sidebar",
         "bg_color": "#ffffff"
       }
     ],
@@ -64,7 +64,7 @@
       {
         "image_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/banner_spot3s.png",
         "local_image": "banner_spot3s.png",
-        "target_url": "https://www.facebook.com/NaamJapVoiceCounter",
+        "target_url": "https://www.facebook.com/NaamJapVoiceCounter?utm_source=allbrowsercleaner&utm_medium=desktop_banner&utm_campaign=spot3_cockpit",
         "bg_color": "#ffffff"
       }
     ],
@@ -77,13 +77,13 @@
     "force_update": false,
     "latest_version": "4.1.1",
     "min_required_version": "1.0.0",
-    "update_message": "A required update is available for All Browser Cleaner.\nPlease update now to ensure proper browser data cleaning and safety."
+    "update_message": "An update is available for All Browser Cleaner.\nUpdate now to get the latest improvements and fixes."
   },
   "notifications": [
     {
       "id": "notif-v41-launch",
       "enabled": true,
-      "title": "Welcome to All Browser Cleaner v4.1",
+      "title": "Welcome to All Browser Cleaner v4.1.1",
       "message": "Rebuilt 3x lighter (under 10 MB) with Pre-Clean Backup & Restore, Keep-List, and instant Ctrl+Alt+C Quick Clean.",
       "action_label": "Visit Website",
       "url": "https://verokod.github.io/all-browser-cleaner/"
