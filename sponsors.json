@@ -1,5 +1,5 @@
 {
-  "config_version": 354,
+  "config_version": 355,
   "footer_text": "Sponsored • Learn more ℹ",
   "remote_config_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/sponsors.json",
   "spot_1_header": {
@@ -75,7 +75,7 @@
   "version_control": {
     "download_url": "https://github.com/verokod/all-browser-cleaner/releases/latest/download/AllBrowserCleanerSetup.exe",
     "force_update": false,
-    "latest_version": "4.2.0",
+    "latest_version": "4.0.0",
     "min_required_version": "1.0.0",
     "update_message": "An update is available for All Browser Cleaner.\nUpdate now to get the latest improvements and fixes."
   },
