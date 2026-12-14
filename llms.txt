@@ -6,13 +6,13 @@
 
 - Platform: Windows 10 and Windows 11 (64-bit)
 - Price: Free, no sign-up
-- Size: Under 10 MB (rebuilt from ~33 MB)
-- Privacy: Cleaning runs on your PC. No browsing history, cookies, usage data or telemetry is collected or uploaded. The only network requests are fetching the small, clearly labelled sponsor banners and checking for updates from Verokod's public GitHub repository; fetching a banner sends no information about you or your PC.
+- Size: ~10 MB (rebuilt from ~33 MB)
+- Privacy: Cleaning runs on your PC. No browsing history, cookies, usage data or telemetry is collected or uploaded. The only network requests are fetching the small, clearly labelled sponsor banners and checking for updates from Verokod's public GitHub repository; these requests send no personal data or telemetry (GitHub receives standard HTTP request headers such as IP address and User-Agent).
 - Latest version and release history: https://verokod.github.io/all-browser-cleaner/changelog
 
 ## What it does
 
-- Detects ALL browsers installed on the PC automatically, including portable and less common browsers. Browsers you leave unticked are never closed and never modified.
+- Detects ALL browsers installed on the PC automatically, including portable and less common browsers. During cleaning, browsers you leave unticked are never closed and never modified (Restore skips Protected browsers).
 - Cleans browsing and download history, cookies, cache, site storage, site settings and permissions, and autofill data — you choose the browsers and the data types.
 - Bookmarks and extensions are never removed by normal cleaning. Saved passwords and extension storage stay off by default and ask for extra confirmation.
 - Smart Junk Preview shows exactly how much junk each browser holds before you clean.
