@@ -12,7 +12,7 @@
 
 ## What it does
 
-- Detects ALL browsers installed on the PC automatically, including portable and less common browsers. During cleaning, browsers you leave unticked are never closed and never modified (Restore skips Protected browsers).
+- Detects ALL browsers installed on the PC automatically, including portable and less common browsers. During cleaning, browsers you leave unticked are never closed and never modified. (Restore affects every browser included in the backup, except Protected ones.)
 - Cleans browsing and download history, cookies, cache, site storage, site settings and permissions, and autofill data — you choose the browsers and the data types.
 - Bookmarks and extensions are never removed by normal cleaning. Saved passwords and extension storage stay off by default and ask for extra confirmation.
 - Smart Junk Preview shows exactly how much junk each browser holds before you clean.
