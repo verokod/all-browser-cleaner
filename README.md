@@ -17,7 +17,7 @@ Free • Windows 10 & 11 • No sign-up
 
 ## What's New in Version 4.2.0
 
-- **3x Smaller & Faster (Under 10 MB!)** — Rebuilt from ~33 MB down to under 10 MB for instant launch and ultra-light memory usage.
+- **3x Smaller & Faster (~10 MB!)** — Rebuilt from ~33 MB down to ~10 MB for instant launch and ultra-light memory usage.
 - **Brand-New Modern Interface** — Clean, responsive design built natively for Windows 10 & 11.
 - **Instant Ctrl+Alt+C Quick Clean** — Clean your selected browsers anytime in the background with one shortcut.
 - **Pre-Clean Backup & Restore** — Safely back up browser profiles before cleaning and restore them anytime.
@@ -45,13 +45,13 @@ Bookmarks and extensions are **never** removed by normal cleaning. Saved passwor
 
 ## Supported browsers
 
-Detection is fully automatic. You can untick any browser to leave it completely untouched — an unticked browser is never closed and never modified.
+Detection is fully automatic. You can untick any browser to leave it completely untouched — during cleaning, an unticked browser is never closed and never modified. (Restore affects every browser included in the backup, except Protected ones.)
 
 All installed browsers are detected automatically — including Google Chrome, Microsoft Edge, Brave, Mozilla Firefox, Opera, Vivaldi, DuckDuckGo, and more. If a browser is ever missed, it can be added manually and is remembered for future runs.
 
 ## Private by design
 
-All cleaning happens on your own PC. All Browser Cleaner collects no data, has no accounts, and uploads nothing — your browsing data never leaves your machine. One honest exception to "offline": the small sponsor banners shown inside the app are downloaded from our public page on GitHub. Downloading a banner sends no information about you or your PC.
+All cleaning happens on your own PC. All Browser Cleaner collects no data, has no accounts, and uploads nothing — your browsing data never leaves your machine. One honest exception to "offline": the small sponsor banners shown inside the app are downloaded from our public page on GitHub (which receives standard HTTP request headers such as your IP address and User-Agent).
 
 ## Contact
 
