@@ -1,5 +1,5 @@
 {
-  "config_version": 352,
+  "config_version": 353,
   "footer_text": "Sponsored • Learn more ℹ",
   "remote_config_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/sponsors.json",
   "spot_1_header": {
@@ -75,7 +75,7 @@
   "version_control": {
     "download_url": "https://github.com/verokod/all-browser-cleaner/releases/latest/download/AllBrowserCleanerSetup.exe",
     "force_update": false,
-    "latest_version": "4.1.1",
+    "latest_version": "4.2.0",
     "min_required_version": "1.0.0",
     "update_message": "An update is available for All Browser Cleaner.\nUpdate now to get the latest improvements and fixes."
   },
@@ -83,7 +83,7 @@
     {
       "id": "notif-v41-launch",
       "enabled": true,
-      "title": "Welcome to All Browser Cleaner v4.1.0",
+      "title": "Welcome to All Browser Cleaner v4.2.0",
       "message": "Rebuilt 3x lighter (under 10 MB) with Pre-Clean Backup & Restore, Keep-List, and instant Ctrl+Alt+C Quick Clean.",
       "action_label": "Visit Website",
       "url": "https://verokod.github.io/all-browser-cleaner/"
