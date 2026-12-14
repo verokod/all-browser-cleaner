@@ -1,5 +1,5 @@
 {
-  "config_version": 357,
+  "config_version": 358,
   "footer_text": "Sponsored • Learn more ℹ",
   "remote_config_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/sponsors.json",
   "spot_1_header": {
@@ -101,6 +101,7 @@
     "enabled": true,
     "title": "Enjoying All Browser Cleaner?",
     "message": "Free, private by design, and built with zero tracking. A quick rating on Microsoft Store helps more users discover the app!",
+    "action_label": "Rate on Store",
     "link": "ms-windows-store://review/?ProductId=9PJS3WD4TS8R"
   },
   "extra_button": {
