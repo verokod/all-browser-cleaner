@@ -1,5 +1,5 @@
 {
-  "config_version": 353,
+  "config_version": 354,
   "footer_text": "Sponsored • Learn more ℹ",
   "remote_config_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/sponsors.json",
   "spot_1_header": {
@@ -83,7 +83,7 @@
     {
       "id": "notif-v41-launch",
       "enabled": true,
-      "title": "Welcome to All Browser Cleaner v4.2.0",
+      "title": "Welcome to All Browser Cleaner v4.1.0",
       "message": "Rebuilt 3x lighter (under 10 MB) with Pre-Clean Backup & Restore, Keep-List, and instant Ctrl+Alt+C Quick Clean.",
       "action_label": "Visit Website",
       "url": "https://verokod.github.io/all-browser-cleaner/"
