@@ -1,5 +1,5 @@
 {
-  "config_version": 361,
+  "config_version": 362,
   "footer_text": "Sponsored • Learn more ℹ",
   "remote_config_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/sponsors.json",
   "spot_1_header": {
@@ -16,10 +16,10 @@
         "bg_color": "#ffffff"
       },
       {
-        "image_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/banner_spot1s.png",
+        "image_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/banner_nordvpn_spot1.png",
         "local_image": "banner_spot1s.png",
-        "target_url": "https://youtube.com/@NaamJapVoiceCounter?utm_source=allbrowsercleaner&utm_medium=desktop_banner&utm_campaign=spot1_header",
-        "bg_color": "#102a43"
+        "target_url": "https://go.nordvpn.net/aff_c?offer_id=15&aff_id=163741&source=allbrowsercleaner",
+        "bg_color": "#0b1f3a"
       }
     ],
     "width": 1080,
@@ -39,10 +39,10 @@
         "bg_color": "#102a43"
       },
       {
-        "image_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/banner_spot2s.png",
+        "image_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/banner_nordvpn_spot2.png",
         "local_image": "banner_spot2s.png",
-        "target_url": "https://instagram.com/naamjapvoicecounter?utm_source=allbrowsercleaner&utm_medium=desktop_banner&utm_campaign=spot2_sidebar",
-        "bg_color": "#ffffff"
+        "target_url": "https://go.nordvpn.net/aff_c?offer_id=15&aff_id=163741&source=allbrowsercleaner",
+        "bg_color": "#08172e"
       }
     ],
     "width": 200,
@@ -62,10 +62,10 @@
         "bg_color": "#ffffff"
       },
       {
-        "image_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/banner_spot3s.png",
+        "image_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/banner_nordpass_spot3.png",
         "local_image": "banner_spot3s.png",
-        "target_url": "https://www.facebook.com/NaamJapVoiceCounter?utm_source=allbrowsercleaner&utm_medium=desktop_banner&utm_campaign=spot3_cockpit",
-        "bg_color": "#ffffff"
+        "target_url": "https://go.nordpass.io/aff_c?offer_id=488&aff_id=163741&url_id=9356&source=allbrowsercleaner",
+        "bg_color": "#f8fafc"
       }
     ],
     "width": 258,
