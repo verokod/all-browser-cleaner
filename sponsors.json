@@ -1,5 +1,5 @@
 {
-  "config_version": 362,
+  "config_version": 363,
   "footer_text": "Sponsored • Learn more ℹ",
   "remote_config_url": "https://raw.githubusercontent.com/verokod/all-browser-cleaner/main/sponsors.json",
   "spot_1_header": {
@@ -81,6 +81,14 @@
   },
   "notifications": [
     {
+      "id": "notif-xmas-2026",
+      "enabled": true,
+      "title": "🎄 Merry Christmas from Verokod!",
+      "message": "Thank you for using All Browser Cleaner this year. Wishing you a joyful, safe, and private holiday season!",
+      "action_label": "Support on Ko-fi ☕",
+      "url": "https://ko-fi.com/verokod"
+    },
+    {
       "id": "notif-v41-launch",
       "enabled": true,
       "title": "Welcome to All Browser Cleaner v4.2.0",
@@ -110,8 +118,8 @@
     "url": ""
   },
   "footer_wish": {
-    "enabled": false,
-    "text": "💡 Tip: Clean weekly for best performance",
+    "enabled": true,
+    "text": "🎄 Merry Christmas from Verokod! Wishing you a safe, fast & private holiday season. 🎁",
     "link": "",
     "color": "#c68b2c"
   }
